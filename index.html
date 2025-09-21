@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Login form - Bedimcode</title>
+</head>
+
+<body>
+   <div class="login">
+      <img src="assets/img/login-bg.png" alt="image" class="login__bg">
+
+      <!-- LOGIN Form -->
+      <form action="#" class="login__form" id="login-form">
+         <h1 class="login__title">Login</h1>
+
+         <div class="login__inputs">
+            <div class="login__box">
+               <input type="email" placeholder="Email ID" class="login__input" required>
+               <i class="ri-mail-fill"></i>
+            </div>
+            <div class="login__box">
+               <input type="password" placeholder="Password" class="login__input" required>
+               <i class="ri-lock-2-fill"></i>
+            </div>
+         </div>
+
+         <div class="login__check">
+            <div class="login__check-box">
+               <input type="checkbox" class="login__check-input" id="user-check">
+               <label for="user-check" class="login__check-label">Remember me</label>
+            </div>
+            <a href="#" class="login__forgot" id="forgot-link">Forgot Password?</a>
+         </div>
+
+         <button type="submit" class="login__button">Login</button>
+
+         <div class="login__register">
+            Don't have an account? <a href="#" id="register-link">Register</a>
+         </div>
+      </form>
+
+      <!-- WELCOME SCREEN -->
+      <div class="login__welcome hidden" id="welcome-screen">
+         <h1 class="login__title">Welcome</h1>
+         <p>You have successfully logged in.</p>
+         <div class="welcome__buttons">
+            <button class="login__button" id="change-password-btn">Change Password</button>
+            <button class="login__button" id="logout-btn">Log out</button>
+         </div>
+      </div>
+
+      <!-- REGISTRATION Form -->
+      <form action="#" class="login__form hidden" id="register-form">
+         <h1 class="login__title">Register</h1>
+
+         <div class="login__inputs">
+            <div class="login__box">
+               <input type="text" placeholder="Username" required class="login__input">
+               <i class="ri-user-fill"></i>
+            </div>
+            <div class="login__box">
+               <input type="email" placeholder="Email ID" required class="login__input">
+               <i class="ri-mail-fill"></i>
+            </div>
+            <div class="login__box">
+               <input type="password" placeholder="Password" required class="login__input">
+               <i class="ri-lock-2-fill"></i>
+            </div>
+         </div>
+
+         <button type="submit" class="login__button">Register</button>
+
+         <div class="login__register">
+            Already have an account? <a href="#" class="back-link">Login</a>
+         </div>
+      </form>
+
+      <!-- FORGOT PASSWORD Form -->
+      <form action="#" class="login__form hidden" id="forgot-form">
+         <h1 class="login__title">Forgot Password</h1>
+
+         <div class="login__inputs">
+            <div class="login__box">
+               <input type="email" placeholder="Email ID" required class="login__input">
+               <i class="ri-mail-fill"></i>
+            </div>
+         </div>
+
+         <button type="submit" class="login__button">Reset Password</button>
+
+         <div class="login__register">
+            <a href="#" class="back-link">Back to Login</a>
+         </div>
+      </form>
+
+      <!-- CHANGE PASSWORD Form -->
+      <form action="#" class="login__form hidden" id="change-password-form">
+         <h1 class="login__title">Change Password</h1>
+
+         <div class="login__inputs">
+            <div class="login__box">
+               <input type="email" placeholder="Email ID" required class="login__input">
+               <i class="ri-mail-fill"></i>
+            </div>
+            <div class="login__box">
+               <input type="password" placeholder="Current Password" required class="login__input">
+               <i class="ri-lock-2-fill"></i>
+            </div>
+            <div class="login__box">
+               <input type="password" placeholder="New Password" required class="login__input">
+               <i class="ri-lock-2-fill"></i>
+            </div>
+         </div>
+
+         <button type="submit" class="login__button">Change Password</button>
+
+         <div class="login__register">
+            <a href="#" class="back-link">Back</a>
+         </div>
+      </form>
+   </div>
+</body>
+<script src="assets/js/app.js"></script>
+
+</html>
